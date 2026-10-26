@@ -6,11 +6,13 @@ import com.muedsa.tvbox.lmm.model.BgmRatingBatchQueryReq
 import com.muedsa.tvbox.lmm.model.BgmRatingBatchQueryResp
 import com.muedsa.tvbox.lmm.model.BgmRatingBatchQueryResult
 import retrofit2.http.Body
+import retrofit2.http.Headers
 import retrofit2.http.POST
 
 interface BgmRatingQueryService {
 
     @POST("api/v1/ratings/batch")
+    @Headers("User-Agent: muedsa/lmm-plugin (https://github.com/muedsa/lmm-plugin)")
     suspend fun batchQuery(@Body req: BgmRatingBatchQueryReq): BgmRatingBatchQueryResp
 
 
