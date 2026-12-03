@@ -46,7 +46,7 @@ class SmartVerifyService(
     }
 
     fun genToken(ts: Long): String {
-        return "${ts}MySecretlmm2026".md5().toHexString()
+        return "${ts}Lmm2026@VipS3cr3t!Kx9PqZ".md5().toHexString()
     }
 
     fun checkNeedValid(doc: Document): Boolean = LmmHtmlParser.checkNeedValid(doc)

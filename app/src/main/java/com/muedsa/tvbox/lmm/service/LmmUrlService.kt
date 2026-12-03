@@ -205,7 +205,7 @@ class LmmUrlService(
             "https://raw.githubusercontent.com/muedsa/lmm-plugin/refs/heads/main/urls",
         )
         val URLS = listOf(
-            "https://www.lmm85.com/",
+            "https://www.lmm21.com/",
             "https://m.lm6.net/",
         )
         val YUN_SITE = "eXVuLjkyY2ouY29t".decodeBase64ToStr()
