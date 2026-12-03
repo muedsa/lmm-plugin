@@ -24,8 +24,8 @@ android {
         applicationId = "com.muedsa.tvbox.lmm"
         minSdk = 24
         targetSdk = 37
-        versionCode = 17
-        versionName = "0.5.3"
+        versionCode = 18
+        versionName = "0.5.4"
     }
 
     signingConfigs {
